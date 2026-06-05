@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bening Dental Care — Klinik Gigi Modern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2d7ff0;--blue-d:#1a5fc4;--blue-l:#e8f1fe;--sky:#f4f9ff;--ink:#152238;--gray:#5d6b82;--line:#dde8f7;--wa:#25d366}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;color:var(--ink);line-height:1.65}
+h1,h2,h3{line-height:1.2;font-weight:700}
+.disp{font-family:'DM Serif Display',serif;font-weight:400}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;max-width:1140px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;color:var(--blue-d)}
+.logo .dot{width:34px;height:34px;background:var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.1rem}
+.nlinks{display:flex;gap:26px;align-items:center}
+.nlinks a{color:var(--gray);font-size:.95rem;font-weight:500}
+.nlinks a:hover{color:var(--blue)}
+.nbtn{background:var(--blue);color:#fff !important;padding:10px 20px;border-radius:50px;font-weight:600;font-size:.9rem}
+.burger{display:none;background:none;border:none;font-size:1.5rem;color:var(--blue-d);cursor:pointer}
+header{background:linear-gradient(160deg,var(--sky),var(--blue-l));padding:80px 0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.badge{display:inline-block;background:#fff;color:var(--blue-d);padding:8px 18px;border-radius:50px;font-size:.85rem;font-weight:600;margin-bottom:22px;box-shadow:0 4px 14px rgba(45,127,240,.12)}
+header h1{font-size:clamp(2.3rem,4.8vw,3.6rem);margin-bottom:20px}
+header h1 .disp{color:var(--blue);font-style:italic}
+header p{font-size:1.15rem;color:var(--gray);margin-bottom:32px;max-width:470px}
+.hbtns{display:flex;gap:14px;flex-wrap:wrap}
+.btn1{background:var(--blue);color:#fff;padding:15px 30px;border-radius:50px;font-weight:600;transition:.25s}
+.btn1:hover{background:var(--blue-d);transform:translateY(-2px)}
+.btn2{background:#fff;color:var(--blue-d);padding:15px 30px;border-radius:50px;font-weight:600;border:1px solid var(--line)}
+.hcard{background:#fff;border-radius:24px;padding:34px;box-shadow:0 20px 50px rgba(45,127,240,.15);text-align:center}
+.hcard .big{font-size:4.5rem;margin-bottom:10px}
+.hcard h3{font-size:1.3rem;margin-bottom:6px}
+.hcard p{color:var(--gray);font-size:.92rem;margin-bottom:20px}
+.hstats{display:flex;justify-content:space-around;border-top:1px solid var(--line);padding-top:20px}
+.hstats b{display:block;font-size:1.5rem;color:var(--blue)}
+.hstats small{color:var(--gray);font-size:.8rem}
+section{padding:80px 0}
+.shead{text-align:center;max-width:560px;margin:0 auto 50px}
+.shead .k{color:var(--blue);font-weight:600;font-size:.9rem;letter-spacing:1px;text-transform:uppercase}
+.shead h2{font-size:clamp(1.9rem,3.5vw,2.7rem);margin:10px 0}
+.shead p{color:var(--gray)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.scard{padding:30px;border-radius:18px;background:var(--sky);transition:.3s}
+.scard:hover{box-shadow:0 14px 36px rgba(45,127,240,.14);transform:translateY(-4px)}
+.scard .ic{width:54px;height:54px;background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:16px;box-shadow:0 4px 12px rgba(45,127,240,.1)}
+.scard h3{font-size:1.18rem;margin-bottom:8px}
+.scard p{color:var(--gray);font-size:.93rem}
+#galeri{background:var(--sky)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.gitem{aspect-ratio:1;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-weight:600;text-align:center;padding:20px}
+.g1{background:linear-gradient(135deg,#2d7ff0,#1a5fc4)}.g2{background:linear-gradient(135deg,#3da5f0,#2d7ff0)}.g3{background:linear-gradient(135deg,#5dc0f0,#3da5f0)}.g4{background:linear-gradient(135deg,#1a5fc4,#2d7ff0)}
+.gitem .e{font-size:3rem;margin-bottom:10px}
+.gitem small{opacity:.85;font-weight:400;font-size:.82rem}
+.testi{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+.tcard .stars{color:#ffb700;margin-bottom:12px}
+.tcard p{color:var(--gray);font-style:italic;margin-bottom:16px}
+.tcard .who{display:flex;align-items:center;gap:12px}
+.tcard .av{width:44px;height:44px;border-radius:50%;background:var(--blue-l);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+.tcard b{font-size:.95rem}.tcard .who small{color:var(--gray);display:block}
+.cta{background:linear-gradient(135deg,var(--blue),var(--blue-d));border-radius:28px;padding:60px 30px;text-align:center;color:#fff}
+.cta h2{font-size:clamp(1.9rem,3.5vw,2.7rem);margin-bottom:14px}
+.cta p{opacity:.9;max-width:480px;margin:0 auto 30px}
+.wabtn{background:#fff;color:var(--blue-d);padding:16px 36px;border-radius:50px;font-weight:700;display:inline-flex;gap:10px;align-items:center;transition:.25s}
+.wabtn:hover{transform:translateY(-2px)}
+footer{background:var(--ink);color:#fff;padding:50px 0 30px}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:30px}
+.foot h4{margin-bottom:14px}.foot p,.foot a{color:#9fb3d1;font-size:.92rem;display:block;margin-bottom:8px}.foot a:hover{color:#fff}
+.fbot{text-align:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);color:#9fb3d1;font-size:.88rem}
+.fwa{position:fixed;bottom:24px;right:24px;width:58px;height:58px;background:var(--wa);border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:200;box-shadow:0 8px 22px rgba(37,211,102,.4);animation:p 2.5s infinite}
+@keyframes p{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.rev{opacity:0;transform:translateY(24px);transition:.6s}.rev.in{opacity:1;transform:none}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.nlinks{display:none}.burger{display:block}.nlinks.open{display:flex;flex-direction:column;position:absolute;top:62px;left:0;right:0;background:#fff;padding:20px;gap:16px;border-bottom:1px solid var(--line)}.foot{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-in">
+    <div class="logo"><span class="dot">🦷</span>Bening Dental</div>
+    <div class="nlinks" id="nl">
+      <a href="#layanan">Layanan</a><a href="#galeri">Galeri</a><a href="#testi">Testimoni</a>
+      <a href="#kontak" class="nbtn">Buat Janji</a>
+    </div>
+    <button class="burger" onclick="document.getElementById('nl').classList.toggle('open')">☰</button>
+  </div>
+</nav>
+<header>
+  <div class="wrap hero">
+    <div class="rev">
+      <span class="badge">✨ Klinik Gigi Modern & Nyaman</span>
+      <h1>Senyum <span class="disp">indah</span> dimulai dari gigi yang sehat</h1>
+      <p>Bening Dental Care menghadirkan perawatan gigi modern dengan teknologi terkini dan dokter gigi berpengalaman.</p>
+      <div class="hbtns">
+        <a href="https://wa.me/6285143289159?text=Halo%20Bening%20Dental,%20saya%20ingin%20konsultasi" class="btn1" target="_blank">Buat Janji Sekarang</a>
+        <a href="#layanan" class="btn2">Lihat Perawatan</a>
+      </div>
+    </div>
+    <div class="hcard rev">
+      <div class="big">🦷</div>
+      <h3>Perawatan Gigi Lengkap</h3>
+      <p>Dari pembersihan hingga perawatan estetika gigi</p>
+      <div class="hstats">
+        <div><b>5000+</b><small>Pasien Senang</small></div>
+        <div><b>4.9★</b><small>Rating Google</small></div>
+        <div><b>8+</b><small>Tahun Melayani</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+<section id="layanan">
+  <div class="wrap">
+    <div class="shead rev"><span class="k">Perawatan Kami</span><h2>Layanan gigi terlengkap</h2><p>Berbagai perawatan untuk menjaga kesehatan dan keindahan gigi Anda.</p></div>
+    <div class="svc">
+      <div class="scard rev"><div class="ic">🪥</div><h3>Scaling & Pembersihan</h3><p>Pembersihan karang gigi untuk gusi yang sehat dan napas segar.</p></div>
+      <div class="scard rev"><div class="ic">🦷</div><h3>Tambal Gigi</h3><p>Penambalan gigi berlubang dengan bahan berkualitas dan tahan lama.</p></div>
+      <div class="scard rev"><div class="ic">✨</div><h3>Pemutihan Gigi</h3><p>Bleaching profesional untuk senyum yang lebih cerah dan percaya diri.</p></div>
+      <div class="scard rev"><div class="ic">😬</div><h3>Behel / Kawat Gigi</h3><p>Perawatan ortodonti untuk merapikan susunan gigi Anda.</p></div>
+      <div class="scard rev"><div class="ic">🔧</div><h3>Cabut Gigi</h3><p>Pencabutan gigi yang aman dan minim rasa sakit oleh dokter ahli.</p></div>
+      <div class="scard rev"><div class="ic">👑</div><h3>Pasang Gigi Palsu</h3><p>Pembuatan gigi tiruan dan crown yang nyaman dan natural.</p></div>
+    </div>
+  </div>
+</section>
+<section id="galeri">
+  <div class="wrap">
+    <div class="shead rev"><span class="k">Galeri</span><h2>Hasil perawatan kami</h2><p>Transformasi senyum pasien-pasien kami.</p></div>
+    <div class="gal">
+      <div class="gitem g1 rev"><div class="e">😁</div>Before & After<small>Pemutihan Gigi</small></div>
+      <div class="gitem g2 rev"><div class="e">🦷</div>Before & After<small>Behel</small></div>
+      <div class="gitem g3 rev"><div class="e">✨</div>Before & After<small>Veneer</small></div>
+      <div class="gitem g4 rev"><div class="e">😊</div>Before & After<small>Scaling</small></div>
+    </div>
+  </div>
+</section>
+<section id="testi">
+  <div class="wrap">
+    <div class="shead rev"><span class="k">Testimoni</span><h2>Kata pasien kami</h2><p>Kepuasan pasien adalah prioritas utama kami.</p></div>
+    <div class="testi">
+      <div class="tcard rev"><div class="stars">★★★★★</div><p>"Pelayanannya ramah banget, dokternya sabar. Gigi saya jadi rapi setelah pasang behel di sini."</p><div class="who"><div class="av">👩</div><div><b>Rina Wati</b><small>Pasien Behel</small></div></div></div>
+      <div class="tcard rev"><div class="stars">★★★★★</div><p>"Tempatnya bersih dan modern. Scaling gak sakit sama sekali. Recommended!"</p><div class="who"><div class="av">👨</div><div><b>Doni Pratama</b><small>Pasien Scaling</small></div></div></div>
+      <div class="tcard rev"><div class="stars">★★★★★</div><p>"Anak saya yang tadinya takut ke dokter gigi jadi nyaman. Terima kasih Bening Dental!"</p><div class="who"><div class="av">👩</div><div><b>Sari Indah</b><small>Orang Tua Pasien</small></div></div></div>
+    </div>
+  </div>
+</section>
+<section id="kontak">
+  <div class="wrap">
+    <div class="cta rev">
+      <h2>Wujudkan senyum impian Anda</h2>
+      <p>Konsultasi gratis untuk kunjungan pertama. Hubungi kami via WhatsApp sekarang.</p>
+      <a href="https://wa.me/6285143289159?text=Halo%20Bening%20Dental,%20saya%20ingin%20konsultasi" class="wabtn" target="_blank">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#1a5fc4"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.4-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 .9-1 2.3s1 2.7 1.2 2.9c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3M12 2a10 10 0 00-8.5 15.3L2 22l4.8-1.3A10 10 0 1012 2z"/></svg>
+        Chat WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><h4>Bening Dental Care</h4><p>Klinik gigi modern dengan perawatan terlengkap dan dokter gigi berpengalaman untuk senyum sehat Anda.</p></div>
+      <div><h4>Jam Praktek</h4><p>Senin–Sabtu: 09.00–20.00</p><p>Minggu: 10.00–15.00</p></div>
+      <div><h4>Kontak</h4><a href="https://wa.me/6285143289159" target="_blank">0851 4328 9159</a><p>Jl. Sudirman No. 45</p><p>Jakarta Pusat</p></div>
+    </div>
+    <div class="fbot">© 2026 Bening Dental Care. Seluruh hak cipta dilindungi.</div>
+  </div>
+</footer>
+<a href="https://wa.me/6285143289159?text=Halo%20Bening%20Dental" class="fwa" target="_blank" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.4-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 .9-1 2.3s1 2.7 1.2 2.9c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3M12 2a10 10 0 00-8.5 15.3L2 22l4.8-1.3A10 10 0 1012 2z"/></svg>
+</a>
+<script>
+document.querySelectorAll('#nl a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nl').classList.remove('open')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+document.querySelectorAll('.rev').forEach((el,i)=>{el.style.transitionDelay=(i%3*.1)+'s';io.observe(el)});
+</script>
+</body>
+</html>
